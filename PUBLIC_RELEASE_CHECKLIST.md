@@ -1,4 +1,4 @@
-# Public release verification and publication checklist
+﻿# Public release verification and publication checklist
 
 - [x] Removed real audit snapshot and host-service/task inventories.
 - [x] Split AUDIT and SET planning into separate reusable cores.

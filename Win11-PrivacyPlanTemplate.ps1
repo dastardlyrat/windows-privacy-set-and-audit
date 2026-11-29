@@ -1,4 +1,4 @@
-#requires -Version 5.1
+﻿#requires -Version 5.1
 <#
 .SYNOPSIS
   Reviewed Windows 11 privacy change plan. Preview by default; apply requires -Apply.

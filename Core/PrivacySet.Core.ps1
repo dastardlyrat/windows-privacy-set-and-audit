@@ -1,4 +1,4 @@
-#requires -Version 5.1
+﻿#requires -Version 5.1
 <#
   PrivacySet.Core.ps1 — plan construction and script export ONLY.
   Does not write to the registry, services, tasks, or policy providers.

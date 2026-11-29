@@ -1,4 +1,4 @@
-# Security and privacy boundaries
+﻿# Security and privacy boundaries
 
 This project inspects and can generate scripts that modify Windows privacy
 policies. Treat generated scripts as privileged configuration changes.

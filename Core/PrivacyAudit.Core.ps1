@@ -1,4 +1,4 @@
-#requires -Version 5.1
+﻿#requires -Version 5.1
 <#
   PrivacyAudit.Core.ps1 — READ ONLY. Reusable collectors for Windows 11.
   Requires a 64-bit Windows PowerShell host. Never invoked by Set engine.

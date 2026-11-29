@@ -1,4 +1,4 @@
-Id,Label,Impact,Scope,Permissive,Casual,Nominal,Secure,Restrictive
+﻿Id,Label,Impact,Scope,Permissive,Casual,Nominal,Secure,Restrictive
 diagnostics.policy.allow_diagnostic_data,Windows diagnostic data level,High,Machine,3,1,1,0,0
 diagnostics.policy.donotshowfeedbacknotifications,Feedback notification prompts,Low,Machine,0,0,1,1,1
 diagnostics.user.tailored_experiences,Diagnostic-data tailored experiences,Low,Current user,1,0,0,0,0

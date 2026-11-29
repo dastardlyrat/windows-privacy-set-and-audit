@@ -1,4 +1,4 @@
-#requires -Version 5.1
+﻿#requires -Version 5.1
 <#
 .SYNOPSIS
   Repair the confirmed PowerShell interpolation/parser defect in generated privacy plans.
