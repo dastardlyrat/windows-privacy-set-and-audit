@@ -1,0 +1,109 @@
+{
+  "Schema": "win11-privacy-preset.v1",
+  "Id": "restrictive",
+  "Label": "Restrictive",
+  "Description": "Privacy lockdown: force deny Windows app camera/microphone/location, system location off, clipboard history denied; significant functional loss is possible.",
+  "Warning": "This profile forcibly denies application camera, microphone and location permissions; voice/video or accessibility features may stop working.",
+  "Targets": [
+    {
+      "Id": "diagnostics.policy.allow_diagnostic_data",
+      "Target": 0
+    },
+    {
+      "Id": "diagnostics.policy.donotshowfeedbacknotifications",
+      "Target": 1
+    },
+    {
+      "Id": "diagnostics.user.tailored_experiences",
+      "Target": 0
+    },
+    {
+      "Id": "diagnostics.user.tailored_policy",
+      "Target": 1
+    },
+    {
+      "Id": "general.advertising_id.policy",
+      "Target": 1
+    },
+    {
+      "Id": "general.language_list_opt_out",
+      "Target": 1
+    },
+    {
+      "Id": "general.app_launch_tracking",
+      "Target": 0
+    },
+    {
+      "Id": "general.policy.consumer_features",
+      "Target": 1
+    },
+    {
+      "Id": "clipboard.user.history",
+      "Target": 0
+    },
+    {
+      "Id": "clipboard.policy.allow_history",
+      "Target": 0
+    },
+    {
+      "Id": "clipboard.policy.cross_device",
+      "Target": 0
+    },
+    {
+      "Id": "location.policy.disable_location",
+      "Target": 1
+    },
+    {
+      "Id": "apppolicy.camera",
+      "Target": 2
+    },
+    {
+      "Id": "apppolicy.microphone",
+      "Target": 2
+    },
+    {
+      "Id": "apppolicy.location",
+      "Target": 2
+    },
+    {
+      "Id": "cloud.delivery_optimization_download_mode",
+      "Target": 0
+    },
+    {
+      "Id": "cloud.connected_devices_policy",
+      "Target": 0
+    },
+    {
+      "Id": "cloud.widgets",
+      "Target": 0
+    },
+    {
+      "Id": "edge.policy.personalizationreportingenabled",
+      "Target": 0
+    },
+    {
+      "Id": "edge.policy.userfeedbackallowed",
+      "Target": 0
+    },
+    {
+      "Id": "edge.policy.trackingprevention",
+      "Target": 3
+    },
+    {
+      "Id": "edge.policy.blockthirdpartycookies",
+      "Target": 1
+    },
+    {
+      "Id": "edge.policy.searchsuggestenabled",
+      "Target": 0
+    },
+    {
+      "Id": "edge.policy.syncdisabled",
+      "Target": 1
+    },
+    {
+      "Id": "ai.recall.disable_snapshots",
+      "Target": 1
+    }
+  ]
+}

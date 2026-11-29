@@ -1,0 +1,560 @@
+{
+  "Schema": "win11-privacy-change-catalog.v1",
+  "Description": "Fixed allowlisted settings eligible for explicit staging; no default changes.",
+  "Entries": [
+    {
+      "Id": "diagnostics.policy.allow_diagnostic_data",
+      "Label": "Windows diagnostic data level",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+      "Name": "AllowTelemetry",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "High",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - Diagnostic data off (Education/Enterprise)"
+        },
+        {
+          "Value": 1,
+          "Label": "1 - Required diagnostic data"
+        },
+        {
+          "Value": 3,
+          "Label": "3 - Optional diagnostic data"
+        }
+      ],
+      "Notes": "Edition and policy precedence matter; loss of diagnostic information is possible",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "diagnostics.policy.donotshowfeedbacknotifications",
+      "Label": "Feedback notification prompts",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+      "Name": "DoNotShowFeedbackNotifications",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "Low",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - Do not suppress prompts"
+        },
+        {
+          "Value": 1,
+          "Label": "1 - Suppress prompts"
+        }
+      ],
+      "Notes": "",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "diagnostics.user.tailored_experiences",
+      "Label": "Diagnostic-data tailored experiences",
+      "Path": "HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Privacy",
+      "Name": "TailoredExperiencesWithDiagnosticDataEnabled",
+      "Kind": "DWord",
+      "Scope": "Current user",
+      "Impact": "Low",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - Off"
+        },
+        {
+          "Value": 1,
+          "Label": "1 - On"
+        }
+      ],
+      "Notes": "",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "diagnostics.user.tailored_policy",
+      "Label": "Tailored experiences policy",
+      "Path": "HKCU:\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+      "Name": "DisableTailoredExperiencesWithDiagnosticData",
+      "Kind": "DWord",
+      "Scope": "Current user",
+      "Impact": "Low",
+      "Choices": [
+        {
+          "Value": 1,
+          "Label": "1 - Disable personalization"
+        },
+        {
+          "Value": 0,
+          "Label": "0 - Do not disable via this policy"
+        }
+      ],
+      "Notes": "",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "general.advertising_id.policy",
+      "Label": "Advertising identifier policy",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AdvertisingInfo",
+      "Name": "DisabledByGroupPolicy",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "Low",
+      "Choices": [
+        {
+          "Value": 1,
+          "Label": "1 - Disable advertising ID"
+        },
+        {
+          "Value": 0,
+          "Label": "0 - No policy restriction"
+        }
+      ],
+      "Notes": "",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "general.language_list_opt_out",
+      "Label": "Language-list website opt-out",
+      "Path": "HKCU:\\Control Panel\\International\\User Profile",
+      "Name": "HttpAcceptLanguageOptOut",
+      "Kind": "DWord",
+      "Scope": "Current user",
+      "Impact": "Low",
+      "Choices": [
+        {
+          "Value": 1,
+          "Label": "1 - Opt out"
+        },
+        {
+          "Value": 0,
+          "Label": "0 - Do not opt out"
+        }
+      ],
+      "Notes": "",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "general.app_launch_tracking",
+      "Label": "Start app launch tracking",
+      "Path": "HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+      "Name": "Start_TrackProgs",
+      "Kind": "DWord",
+      "Scope": "Current user",
+      "Impact": "Low",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - Off"
+        },
+        {
+          "Value": 1,
+          "Label": "1 - On"
+        }
+      ],
+      "Notes": "",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "general.policy.consumer_features",
+      "Label": "Windows consumer experiences",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+      "Name": "DisableWindowsConsumerFeatures",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "Low",
+      "Choices": [
+        {
+          "Value": 1,
+          "Label": "1 - Disable consumer experiences"
+        },
+        {
+          "Value": 0,
+          "Label": "0 - Do not restrict via policy"
+        }
+      ],
+      "Notes": "",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "clipboard.user.history",
+      "Label": "Local clipboard history",
+      "Path": "HKCU:\\Software\\Microsoft\\Clipboard",
+      "Name": "EnableClipboardHistory",
+      "Kind": "DWord",
+      "Scope": "Current user",
+      "Impact": "Medium",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - Off"
+        },
+        {
+          "Value": 1,
+          "Label": "1 - On"
+        }
+      ],
+      "Notes": "Local history can retain sensitive copied text; independent from cloud sync",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "clipboard.policy.allow_history",
+      "Label": "Clipboard history machine policy",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+      "Name": "AllowClipboardHistory",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "Medium",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - Disallow clipboard history"
+        },
+        {
+          "Value": 1,
+          "Label": "1 - Allow history"
+        }
+      ],
+      "Notes": "May override per-user preference",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "clipboard.policy.cross_device",
+      "Label": "Cross-device clipboard policy",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+      "Name": "AllowCrossDeviceClipboard",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "Medium",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - Block cloud clipboard"
+        },
+        {
+          "Value": 1,
+          "Label": "1 - Permit cross-device clipboard"
+        }
+      ],
+      "Notes": "May affect copy between devices",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "location.policy.disable_location",
+      "Label": "Windows location service policy",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\LocationAndSensors",
+      "Name": "DisableLocation",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "High",
+      "Choices": [
+        {
+          "Value": 1,
+          "Label": "1 - Block Windows location"
+        },
+        {
+          "Value": 0,
+          "Label": "0 - Do not block by this policy"
+        }
+      ],
+      "Notes": "Could affect location-dependent apps; app permission is a separate layer",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "apppolicy.camera",
+      "Label": "App permission policy: Camera",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+      "Name": "LetAppsAccessCamera",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "High",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - User in control"
+        },
+        {
+          "Value": 2,
+          "Label": "2 - Force deny Windows apps"
+        }
+      ],
+      "Notes": "A global policy affecting app capability; may disrupt calls or accessibility. Desktop app behavior differs.",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "apppolicy.microphone",
+      "Label": "App permission policy: Microphone",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+      "Name": "LetAppsAccessMicrophone",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "High",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - User in control"
+        },
+        {
+          "Value": 2,
+          "Label": "2 - Force deny Windows apps"
+        }
+      ],
+      "Notes": "A global policy affecting app capability; may disrupt calls or accessibility. Desktop app behavior differs.",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "apppolicy.location",
+      "Label": "App permission policy: Location",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppPrivacy",
+      "Name": "LetAppsAccessLocation",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "High",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - User in control"
+        },
+        {
+          "Value": 2,
+          "Label": "2 - Force deny Windows apps"
+        }
+      ],
+      "Notes": "A global policy affecting app capability; may disrupt calls or accessibility. Desktop app behavior differs.",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "cloud.delivery_optimization_download_mode",
+      "Label": "Delivery Optimization download mode",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization",
+      "Name": "DODownloadMode",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "Medium",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - HTTP only, no peer-to-peer"
+        },
+        {
+          "Value": 1,
+          "Label": "1 - Peer-to-peer on local network"
+        }
+      ],
+      "Notes": "This does not disable Windows Update or downloads",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "cloud.connected_devices_policy",
+      "Label": "Cross-device experiences policy",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+      "Name": "EnableCdp",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "Medium",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - Disable connected experiences"
+        },
+        {
+          "Value": 1,
+          "Label": "1 - Enable connected experiences"
+        }
+      ],
+      "Notes": "",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "cloud.widgets",
+      "Label": "Widgets policy",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Dsh",
+      "Name": "AllowNewsAndInterests",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "Low",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - Disable Widgets"
+        },
+        {
+          "Value": 1,
+          "Label": "1 - Permit Widgets"
+        }
+      ],
+      "Notes": "",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "edge.policy.personalizationreportingenabled",
+      "Label": "Edge personalization reporting",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+      "Name": "PersonalizationReportingEnabled",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "Low",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - Off"
+        },
+        {
+          "Value": 1,
+          "Label": "1 - On"
+        }
+      ],
+      "Notes": "",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "edge.policy.userfeedbackallowed",
+      "Label": "Edge feedback prompts",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+      "Name": "UserFeedbackAllowed",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "Low",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - Disallow"
+        },
+        {
+          "Value": 1,
+          "Label": "1 - Allow"
+        }
+      ],
+      "Notes": "",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "edge.policy.trackingprevention",
+      "Label": "Edge tracking prevention level",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+      "Name": "TrackingPrevention",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "Medium",
+      "Choices": [
+        {
+          "Value": 1,
+          "Label": "1 - Basic"
+        },
+        {
+          "Value": 2,
+          "Label": "2 - Balanced"
+        },
+        {
+          "Value": 3,
+          "Label": "3 - Strict"
+        }
+      ],
+      "Notes": "Strict may break some websites; verify effective state in edge://policy",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "edge.policy.blockthirdpartycookies",
+      "Label": "Edge block third-party cookies",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+      "Name": "BlockThirdPartyCookies",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "Medium",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - Do not mandate block"
+        },
+        {
+          "Value": 1,
+          "Label": "1 - Block"
+        }
+      ],
+      "Notes": "Some authentication/website behavior may be affected",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "edge.policy.searchsuggestenabled",
+      "Label": "Edge search provider suggestions",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+      "Name": "SearchSuggestEnabled",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "Low",
+      "Choices": [
+        {
+          "Value": 0,
+          "Label": "0 - Off"
+        },
+        {
+          "Value": 1,
+          "Label": "1 - On"
+        }
+      ],
+      "Notes": "",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "edge.policy.syncdisabled",
+      "Label": "Edge profile synchronization",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+      "Name": "SyncDisabled",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "Medium",
+      "Choices": [
+        {
+          "Value": 1,
+          "Label": "1 - Disable browser sync"
+        },
+        {
+          "Value": 0,
+          "Label": "0 - Do not disable by policy"
+        }
+      ],
+      "Notes": "May interrupt cross-device bookmark/password synchronization",
+      "MinBuild": 22000,
+      "MinUBR": 0
+    },
+    {
+      "Id": "ai.recall.disable_snapshots",
+      "Label": "Recall: disallow snapshot saving",
+      "Path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI",
+      "Name": "DisableAIDataAnalysis",
+      "Kind": "DWord",
+      "Scope": "Machine",
+      "Impact": "High",
+      "Choices": [
+        {
+          "Value": 1,
+          "Label": "1 - Disallow snapshots"
+        }
+      ],
+      "Notes": "Only supported on eligible Windows 11 builds; guard against unsupported builds",
+      "MinBuild": 26100,
+      "MinUBR": 3915
+    }
+  ]
+}

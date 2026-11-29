@@ -1,0 +1,36 @@
+# Private machine records - never commit or upload
+**/PrivacyAudit.json
+**/HostInventory.json
+**/CapabilityConsentAggregates.csv
+**/Controls.csv
+**/PolicyNames.csv
+**/Services.csv
+**/Tasks.csv
+**/PrivacyPlan_*.ps1
+**/GeneratedPlans/
+**/Backups/
+**/Exports/
+**/Audit_*/
+**/AuditSnapshots/
+**/PrivateData/
+**/Backup_*.json
+**/Backup_*.ps1
+**/*.bak
+**/*.log
+**/*.etl
+**/*.dmp
+**/*.hdmp
+**/*.mdmp
+# Local development artifacts
+**/__pycache__/
+**/.pytest_cache/
+**/*.pyc
+.DS_Store
+Thumbs.db
+
+# Generated profile scripts (host-bound; never commit)
+**/Privacy-[Cc]asual.ps1
+**/Privacy-[Nn]ominal.ps1
+**/Privacy-[Ss]ecure.ps1
+**/Privacy-[Pp]ermissive.ps1
+**/Privacy-[Rr]estrictive.ps1

@@ -1,0 +1,105 @@
+{
+  "Schema": "win11-privacy-preset.v1",
+  "Id": "casual",
+  "Label": "Casual",
+  "Description": "Everyday privacy: required diagnostics, advertising ID disabled; user control retained for apps and cloud conveniences.",
+  "Warning": "Review every staged policy and its effects before applying.",
+  "Targets": [
+    {
+      "Id": "diagnostics.policy.allow_diagnostic_data",
+      "Target": 1
+    },
+    {
+      "Id": "diagnostics.policy.donotshowfeedbacknotifications",
+      "Target": 0
+    },
+    {
+      "Id": "diagnostics.user.tailored_experiences",
+      "Target": 0
+    },
+    {
+      "Id": "diagnostics.user.tailored_policy",
+      "Target": 0
+    },
+    {
+      "Id": "general.advertising_id.policy",
+      "Target": 1
+    },
+    {
+      "Id": "general.language_list_opt_out",
+      "Target": 0
+    },
+    {
+      "Id": "general.app_launch_tracking",
+      "Target": 1
+    },
+    {
+      "Id": "general.policy.consumer_features",
+      "Target": 0
+    },
+    {
+      "Id": "clipboard.user.history",
+      "Target": 1
+    },
+    {
+      "Id": "clipboard.policy.allow_history",
+      "Target": 1
+    },
+    {
+      "Id": "clipboard.policy.cross_device",
+      "Target": 1
+    },
+    {
+      "Id": "location.policy.disable_location",
+      "Target": 0
+    },
+    {
+      "Id": "apppolicy.camera",
+      "Target": 0
+    },
+    {
+      "Id": "apppolicy.microphone",
+      "Target": 0
+    },
+    {
+      "Id": "apppolicy.location",
+      "Target": 0
+    },
+    {
+      "Id": "cloud.delivery_optimization_download_mode",
+      "Target": 1
+    },
+    {
+      "Id": "cloud.connected_devices_policy",
+      "Target": 1
+    },
+    {
+      "Id": "cloud.widgets",
+      "Target": 1
+    },
+    {
+      "Id": "edge.policy.personalizationreportingenabled",
+      "Target": 0
+    },
+    {
+      "Id": "edge.policy.userfeedbackallowed",
+      "Target": 1
+    },
+    {
+      "Id": "edge.policy.trackingprevention",
+      "Target": 2
+    },
+    {
+      "Id": "edge.policy.blockthirdpartycookies",
+      "Target": 0
+    },
+    {
+      "Id": "edge.policy.searchsuggestenabled",
+      "Target": 1
+    },
+    {
+      "Id": "edge.policy.syncdisabled",
+      "Target": 0
+    }
+  ]
+}

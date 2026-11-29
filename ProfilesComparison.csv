@@ -1,0 +1,26 @@
+Id,Label,Impact,Scope,Permissive,Casual,Nominal,Secure,Restrictive
+diagnostics.policy.allow_diagnostic_data,Windows diagnostic data level,High,Machine,3,1,1,0,0
+diagnostics.policy.donotshowfeedbacknotifications,Feedback notification prompts,Low,Machine,0,0,1,1,1
+diagnostics.user.tailored_experiences,Diagnostic-data tailored experiences,Low,Current user,1,0,0,0,0
+diagnostics.user.tailored_policy,Tailored experiences policy,Low,Current user,0,0,1,1,1
+general.advertising_id.policy,Advertising identifier policy,Low,Machine,0,1,1,1,1
+general.language_list_opt_out,Language-list website opt-out,Low,Current user,0,0,1,1,1
+general.app_launch_tracking,Start app launch tracking,Low,Current user,1,1,1,0,0
+general.policy.consumer_features,Windows consumer experiences,Low,Machine,0,0,1,1,1
+clipboard.user.history,Local clipboard history,Medium,Current user,1,1,1,0,0
+clipboard.policy.allow_history,Clipboard history machine policy,Medium,Machine,1,1,1,1,0
+clipboard.policy.cross_device,Cross-device clipboard policy,Medium,Machine,1,1,0,0,0
+location.policy.disable_location,Windows location service policy,High,Machine,0,0,0,0,1
+apppolicy.camera,App permission policy: Camera,High,Machine,0,0,0,0,2
+apppolicy.microphone,App permission policy: Microphone,High,Machine,0,0,0,0,2
+apppolicy.location,App permission policy: Location,High,Machine,0,0,0,0,2
+cloud.delivery_optimization_download_mode,Delivery Optimization download mode,Medium,Machine,1,1,0,0,0
+cloud.connected_devices_policy,Cross-device experiences policy,Medium,Machine,1,1,1,0,0
+cloud.widgets,Widgets policy,Low,Machine,1,1,0,0,0
+edge.policy.personalizationreportingenabled,Edge personalization reporting,Low,Machine,1,0,0,0,0
+edge.policy.userfeedbackallowed,Edge feedback prompts,Low,Machine,1,1,1,0,0
+edge.policy.trackingprevention,Edge tracking prevention level,Medium,Machine,1,2,2,3,3
+edge.policy.blockthirdpartycookies,Edge block third-party cookies,Medium,Machine,0,0,0,1,1
+edge.policy.searchsuggestenabled,Edge search provider suggestions,Low,Machine,1,1,1,0,0
+edge.policy.syncdisabled,Edge profile synchronization,Medium,Machine,0,0,0,1,1
+ai.recall.disable_snapshots,Recall: disallow snapshot saving,High,Machine,UNCHANGED,UNCHANGED,UNCHANGED,1,1
