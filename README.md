@@ -1,5 +1,7 @@
 # Windows Privacy Set and Audit
 
+**Public discovery:** [Research directory](https://dastardlyrat.github.io/research.html) · [Machine index](https://dastardlyrat.github.io/machine.html) · [Component map](https://dastardlyrat.github.io/repositories/windows-privacy-set-and-audit/index.json). Reference-only navigation; no execution or production authority.
+
 **Refactor v2.0 — Windows 11 privacy auditing and controlled setting changes**
 
 A Windows PowerShell 5.1 / WinForms desktop utility for observing privacy-relevant Windows 11 configuration, staging explicit choices, exporting self-contained guarded scripts, and restoring prior settings from backups.
